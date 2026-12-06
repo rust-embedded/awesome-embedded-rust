@@ -1422,6 +1422,7 @@ Work in progress crates. Help the authors make these crates awesome!
 - [OxCC](https://github.com/jonlamb-gh/oxcc): A port of Open Source Car Control written in Rust
 - [Rubble](https://github.com/jonas-schievink/rubble): A pure-Rust embedded BLE stack [![crates.io](https://img.shields.io/crates/v/rubble.svg)](https://crates.io/crates/rubble)
 - [post-haste](https://github.com/petekubiak/post-haste): A no_std, alloc-free async Rust library for creating modular projects.
+- [🤖 blockle-os](https://github.com/Blocklechain/blockle-os): `no_std`, no-alloc, no-panic LMS/HSS (RFC 8554) and ML-DSA-44 (FIPS 204) signature verifier for the firmware update path on Cortex-M. Phase 1 of 5 implemented.
 
 ## Panic handling
 
