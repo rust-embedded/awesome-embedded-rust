@@ -1051,7 +1051,7 @@ Otherwise, please add it to the [WIP section](#wip) below.
 [rotary-encoder-hal]: https://crates.io/crates/rotary-encoder-hal
 [sega-controller]: https://crates.io/crates/sega-controller
 [SGP30]: https://crates.io/crates/sgp30
-[sensirion-sgp4x] https://crates.io/creates/sensirion-sgp4x
+[sensirion-sgp4x]: https://crates.io/creates/sensirion-sgp4x
 [SH1106]: https://crates.io/crates/sh1106
 [shared-bus]: https://github.com/Rahix/shared-bus
 [shift-register-driver]: https://crates.io/crates/shift-register-driver
