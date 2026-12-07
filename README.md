@@ -886,6 +886,7 @@ Otherwise, please add it to the [WIP section](#wip) below.
 1. [rotary-encoder-hal] - GPIO - A rotary encoder driver using `embedded-hal` - [Intro blog post][28] - [![crates.io](https://img.shields.io/crates/v/rotary-encoder-hal.svg)](https://crates.io/crates/rotary-encoder-hal)
 1. [sega-controller] - GPIO - Sega controller input - [github][68] - [![crates.io](https://img.shields.io/crates/v/sega-controller.svg)](https://crates.io/crates/sega-controller)
 1. [SGP30] - I2C - Gas sensor - [Intro blog post][6] - [![crates.io](https://img.shields.io/crates/v/sgp30.svg)](https://crates.io/crates/sgp30)
+1. [sensirion-sgp4x] - I2C - Async/Sync platform agnostic driver for Sensirion SGP4x series of VOC and NOx sensors. - [![crates.io](https://img.shields.io/crates/v/sensirion-sgp4x.svg)](https://crates.io/crates/sensirion-sgp4x)
 1. [SH1106] - I2C - Monochrome OLED display controller - [Intro post][19] [![crates.io](https://img.shields.io/crates/v/sh1106.svg)](https://crates.io/crates/sh1106)
 1. [shared-bus] - I2C - utility driver for sharing a bus between multiple devices - [Intro post][16] [![crates.io](https://img.shields.io/crates/v/shared-bus.svg)](https://crates.io/crates/shared-bus)
 1. [shift-register-driver] - GPIO - Shift register - [Intro blog post][10] - [![crates.io](https://img.shields.io/crates/v/shift-register-driver.svg)](https://crates.io/crates/shift-register-driver)
@@ -1050,6 +1051,7 @@ Otherwise, please add it to the [WIP section](#wip) below.
 [rotary-encoder-hal]: https://crates.io/crates/rotary-encoder-hal
 [sega-controller]: https://crates.io/crates/sega-controller
 [SGP30]: https://crates.io/crates/sgp30
+[sensirion-sgp4x] https://crates.io/creates/sensirion-sgp4x
 [SH1106]: https://crates.io/crates/sh1106
 [shared-bus]: https://github.com/Rahix/shared-bus
 [shift-register-driver]: https://crates.io/crates/shift-register-driver
