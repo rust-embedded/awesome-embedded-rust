@@ -1168,7 +1168,7 @@ Work in progress drivers. Help the authors make these crates awesome!
 1. [SCD30] - I2C - CO₂ sensor - [![crates.io](https://img.shields.io/crates/v/scd30.svg)](https://crates.io/crates/scd30)
 1. [SHT2x] - I2C - temperature / humidity sensors
 1. [SHT3x] - I2C - Temperature / humidity sensors
-1. [sensirion-sht3x] - I2C - Platform agnostic driver for Sensirion SHT3x series temperature & humidity sensors. [![crates.io](https://img.shields.io/crates/v/sensirion-sht3x.svg)](https://crates.io/crates/sensirion-sht3x)
+1. [sensirion-sht3x] - I2C - Async/Sync platform agnostic driver for Sensirion SHT3x series temperature & humidity sensors. [![crates.io](https://img.shields.io/crates/v/sensirion-sht3x.svg)](https://crates.io/crates/sensirion-sht3x)
 1. [SI5351] - I2C - clock generator
 1. [SI7021] - I2C - Humidity and temperature sensor
 1. [SPL06-007] - I2C - Pressure and temperature sensor - [![crates.io](https://img.shields.io/crates/v/spl06-007.svg)](https://crates.io/crates/spl06-007)
