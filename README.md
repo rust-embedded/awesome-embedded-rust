@@ -1166,6 +1166,7 @@ Work in progress drivers. Help the authors make these crates awesome!
 1. [RFM69] - SPI - ISM radio transceiver
 1. [RN2xx3] - Serial - A driver for the RN2483 / RN2903 LoRaWAN modems by Microchip
 1. [SCD30] - I2C - CO₂ sensor - [![crates.io](https://img.shields.io/crates/v/scd30.svg)](https://crates.io/crates/scd30)
+1. [sensirion-scd4x] - I2C - Platform-agnostic no_std Rust driver for the Sensirion SCD40, SCD41 and SCD43 CO2 sensors - [![crates.io](https://img.shields.io/crates/v/sensirion-scd4x.svg)](https://crates.io/crates/sensirion-scd4x)
 1. [SHT2x] - I2C - temperature / humidity sensors
 1. [SHT3x] - I2C - Temperature / humidity sensors
 1. [SI5351] - I2C - clock generator
@@ -1272,6 +1273,7 @@ Work in progress drivers. Help the authors make these crates awesome!
 [RFM69]: https://github.com/lolzballs/rfm69
 [RN2xx3]: https://github.com/dbrgn/rn2xx3-rs/
 [SCD30]: https://crates.io/crates/scd30
+[sensirion-scd4x]: https://crates.io/crates/sensirion-scd4x
 [SHT2x]: https://github.com/dbrgn/sht2x-rs
 [SHT3x]: https://github.com/miek/sht3x-rs
 [SI5351]: https://github.com/ilya-epifanov/si5351
