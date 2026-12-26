@@ -1422,6 +1422,7 @@ Work in progress crates. Help the authors make these crates awesome!
 - [OxCC](https://github.com/jonlamb-gh/oxcc): A port of Open Source Car Control written in Rust
 - [Rubble](https://github.com/jonas-schievink/rubble): A pure-Rust embedded BLE stack [![crates.io](https://img.shields.io/crates/v/rubble.svg)](https://crates.io/crates/rubble)
 - [post-haste](https://github.com/petekubiak/post-haste): A no_std, alloc-free async Rust library for creating modular projects.
+- [GekkZero](https://github.com/GekkGo/gekkzero): A `no_std`, zero-alloc, `#![forbid(unsafe_code)]` 6-DoF positioning (24-error-DoF FEJ-ESKF), GNSS anti-spoofing, and `.ggtile` HMM road-matching engine (Apache-2.0 OR MIT, CI-checked on `thumbv7em-none-eabihf`).
 
 ## Panic handling
 
