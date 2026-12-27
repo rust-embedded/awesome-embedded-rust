@@ -1393,6 +1393,7 @@ Work in progress drivers. Help the authors make these crates awesome!
 1. [adafruit-bluefruit-protocol]: A `no_std` parser for the [Adafruit Bluefruit LE Connect controller protocol]. - [![crates.io](https://img.shields.io/crates/v/adafruit-bluefruit-protocol)](https://crates.io/crates/adafruit-bluefruit-protocol)
 1. [wtx](https://github.com/c410-f3r/wtx): Among other things, provides implementations to interact with HTTP, WebSockets and Databases.
 1. [uf-ahrs](https://crates.io/crates/uf-ahrs): AHRS sensor fusion library for embedded and `no_std` environments, implementing `Mahony`, `Madgwick`, and `VQF` filters. - [![crates.io](https://img.shields.io/crates/v/uf-ahrs.svg)](https://crates.io/crates/uf-ahrs)
+1. [🤖 open-znp](https://github.com/gregoreesmaa/open-znp): Clean-room Zigbee 3.0 coordinator stack implementing TI ZNP for Home Assistant and Zigbee2MQTT on EFR32, ESP32-S3, or Linux/macOS.
 
 [no-std-category]: https://crates.io/categories/no-std
 [`cmim`]: https://crates.io/crates/cmim
